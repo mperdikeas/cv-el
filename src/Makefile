@@ -1,8 +1,8 @@
 DOCUMENT=cv-mperdikeas-el.tex
 .PHONY: all clean
 all:
-	pdflatex -interaction=nonstopmode $(DOCUMENT)
-	pdflatex -interaction=nonstopmode $(DOCUMENT)
+	xelatex -interaction=nonstopmode $(DOCUMENT)
+	xelatex -interaction=nonstopmode $(DOCUMENT)
 spell-check:
 	aspell -t -c $(DOCUMENT)
 clean:
